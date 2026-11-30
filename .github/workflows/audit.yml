@@ -6,6 +6,10 @@ on:
 name: Security audit
 jobs:
   audit:
+    permissions:
+      checks: write
+      contents: read
+      issues: write
     name: Audit
     runs-on: ubuntu-latest
 
